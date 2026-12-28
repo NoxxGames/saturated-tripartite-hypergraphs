@@ -1,0 +1,299 @@
+version: v0.4
+project:
+  name: Sparse tripartite hypergraphs saturated for perfect matchings
+  description: A balanced tripartite hypergraph is saturated for perfect matchings if it has no perfect
+    matching and inserting any single missing crossing triple creates one. How sparse can it be if
+    rational and signed integer unit margins must survive forced matchings? We give constructions
+    on every eligible side, including a smaller excess at small depth. In binary displacement systems
+    we prove two different exact minima according to whether a response can be chosen strategically
+    or the signed test must pass after every short history. They first differ at side 16, with 400
+    and 448 edges. We also treat bounded physical edge damage, identify sharp thresholds for the signed
+    criterion with a growing budget of missing baseline labels, and determine forced zeros and an
+    exact negative-mass minimum in an explicit residual family. The Challenge and README give the
+    precise hypotheses and scope. Historical novelty has not been established.
+  authors:
+  - Joshua Taylor
+  responsible_maintainers:
+  - Joshua Taylor
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C65
+  - 05D15
+  - 05C70
+  - 05D05
+sources:
+- title: Sparse tripartite hypergraphs saturated for perfect matchings
+  type: paper
+  relationship: formalizes
+  location: Private specialist manuscript, revision 11, 28 December 2026, 39 pages. Sections 1–8 and
+    Appendices A–E.
+  id: SHA-256 4d41704e40660c27d64cbc8735fc3bf8ea4a128ac60bed34cb8faeac41018f2e
+  note: Unpublished AI-assisted research manuscript. Formalization and prose evolved together, following
+    the earlier v10 source. The improved bounds and scope are explained in the README. The statements
+    can be evaluated independently of access to the manuscript. No external endorsement is implied.
+- title: Sparse tripartite hypergraphs saturated for perfect matchings, earlier specialist draft
+  type: paper
+  relationship: formalizes
+  location: Private v10, 13 December 2026, 36 pages.
+  id: SHA-256 25ca22b84859478ddf8a1be8289d67696bc19208a48e7822470a08ed3f1bc807
+  note: Earlier statements underlying the proof development. Subsequent improvements include the explicit
+    coefficient 14 in the upper bound and a stronger weight estimate.
+- title: A combinatorial problem on abelian groups
+  authors:
+  - Marshall Hall, Jr.
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.1090/S0002-9939-1952-0050579-7
+  location: Proceedings of the American Mathematical Society 3 (1952), 584–587.
+  note: The classical displacement theorem is proved as an internal dependency for Lemma 3.
+- title: Multidimensional matrices in hypergraph matchings problems
+  authors:
+  - A. A. Taranenko
+  type: other
+  relationship: background
+  location: Combinatorics and Geometry Days II, MIPT, 2020, slide 25.
+  id: https://combgeo.org/wp-content/uploads/2020/04/Taranenko.-Matchings-and-matrices.pdf#page=75
+  note: PM-extremality terminology for the single-insertion property.
+- title: On the König–Hall–Egerváry theorem for multidimensional matrices and multipartite hypergraphs
+  authors:
+  - A. A. Taranenko
+  type: paper
+  relationship: background
+  id: https://doi.org/10.1016/j.disc.2021.112447
+  location: Discrete Mathematics 344 (2021), 112447. See also the linked preprint on fractional extremality.
+- title: A theorem on independence relations
+  authors:
+  - Richard Rado
+  type: paper
+  relationship: background
+  id: https://doi.org/10.1093/qmath/os-13.1.83
+  note: Transversal theory background to the binary argument.
+- title: Transversal theory and matroids
+  authors:
+  - D. J. A. Welsh
+  type: paper
+  relationship: background
+  id: https://doi.org/10.4153/CJM-1969-145-0
+  location: Corollary on p. 1324, reference 7 on p. 1330.
+  note: Credits the partial result to H. Perfect, Abstract linear dependence, Sheffield seminar report,
+    1967.
+- title: A step beyond Kemperman’s structure theorem
+  authors:
+  - D. J. Grynkiewicz
+  type: paper
+  relationship: background
+  id: https://doi.org/10.1112/S0025579300000966
+  location: Proposition 2.4 of arXiv 0710.1041 gives the non-extendibility condition.
+- title: Finding almost squares
+  authors:
+  - T. H. Chan
+  type: paper
+  relationship: adapts
+  id: https://doi.org/10.4064/aa121-3-2
+  note: Symmetric nearby products in the size arithmetic for Theorem 11.
+- title: Bruck nets, codes, and characters of loops
+  authors:
+  - G. E. Moorhouse
+  type: paper
+  relationship: background
+  id: https://doi.org/10.1007/BF00123956
+  note: Rank background in the intact incidence setting.
+- title: Abelianization Torsion, Universal All-n Distance Smith Normal Forms, and Laplacian Separation
+    Across Latin Square and k-Net Graphs
+  authors:
+  - L. Eriksson
+  type: paper
+  relationship: background
+  id: https://airr.science/papers/ARR-2026-64JGDXNGD9982R6P/
+  note: AIRR preprint v1, December 2026. Context for the intact neutral presentation, no reliance
+    on the review scores or an external proof.
+related_formalizations:
+- id: SHA-256 cc23bd8cd0df648093b68e31539ab603b12cbc4c83c3f7e0e22bad5a593c3371
+  relationship: builds-on
+  note: Earlier private v10 Lean project. All 197 files preserved.
+- id: SHA-256 2a519e57ed3beac84457626dec835b1f23a0977be53ae5e1d90cb75b220daa22
+  relationship: builds-on
+  note: The earlier private v11 project contains V11.lean. This repository preserves all 198 of its
+    Lean files and includes two additional interface files.
+status:
+  scope: The 26 selected declarations cover the main conclusions of the 17 numbered mathematical results
+    and certain auxiliary statements. The proof development also contains supporting results and examples.
+    See README for quantifier domains and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family, ChatGPT and Codex
+    framework: OpenAI Codex
+    tool_setup: Extensive AI use for the mathematics, proof engineering, Lean formalization, writing
+      and internal audits. Earlier AI workers contributed to the initial project. The v11 and subsequent
+      pre-submission review used three existing project chats.
+    cost:
+      wall_time: Not tracked across all stages
+      spend_usd: Not tracked
+      hardware: Local CPU for mathematical computations and checking. Model inference via the service.
+    prompting_notes: Develop and verify the stated conjectures in the underlying mathematical project,
+      formalize the complete manuscript and actively seek counterexamples.
+  spend_usd: Not tracked
+  notes: Joshua Taylor directed the research, selected the formalization target, requested adversarial
+    review and took responsibility for this release. Substantial mathematical development, proof strategies,
+    Lean source, experiments, text and internal review were produced by AI. Exact model routing across
+    the earlier sessions was not recorded.
+fidelity:
+  divergences: The formalization uses alternative proofs, including a contraction argument for independent
+    representatives and quotient methods for integer transport. Theorem 1 and Theorem 11 are existence
+    assertions including all prescribed properties. The explicit placement check for Proposition 7
+    is supplemental. The comparison of the quantitative estimate asserts two simultaneous tables with
+    the specified bounds. Individual algorithm runs, optional spectral estimates, literature comparisons
+    and the complete historical numerical supplement are outside this selection. See README.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Astra Researcher (AI contributor and reviewer)
+  - Astra Reviewer (AI contributor and reviewer)
+  notes: Internal cross-checks of manuscript fidelity by AI contributors, formal compilation, kernel
+    checks and selected independent finite controls. No human referee endorsement. No priority claim.
+alignment:
+  namespace: Primrose
+  statements:
+  - source: Theorem 1, p. 2
+    lean: Primrose.Revision11.sparse
+    module: V11
+    status: proved
+    note: Cyclic constructions. Full statement and scope in README.md.
+  - source: Theorem 2, p. 2
+    lean: Primrose.theorem2
+    module: Theorem2
+    status: proved
+    note: Two binary minima. Full statement and scope in README.md.
+  - source: Lemma 3, p. 4
+    lean: Primrose.Displacement.lemma3_match
+    module: DisplacementExtras
+    status: proved
+    note: Displacement criterion. Full statement and scope in README.md.
+  - source: Lemma 3, p. 4
+    lean: Primrose.Displacement.actual_saturation
+    module: Hall
+    status: proved
+    note: Individual insertions. Full statement and scope in README.md.
+  - source: Lemma 4, p. 5
+    lean: Primrose.lemma4
+    module: DenseAddition
+    status: proved
+    note: Dense addition. Full statement and scope in README.md.
+  - source: Lemma 5, p. 6
+    lean: Primrose.lemma5
+    module: RealSpan
+    status: proved
+    note: Residual certificates. Full statement and scope in README.md.
+  - source: Lemma 5, p. 6
+    lean: Primrose.lemma5_least
+    module: Threshold
+    status: proved
+    note: Joint sharpness. Full statement and scope in README.md.
+  - source: Lemma 5, p. 6
+    lean: Primrose.retained_weights
+    module: SaturationProof
+    status: proved
+    note: Two tables under stronger density. Full statement and scope in README.md.
+  - source: Appendix B, p. 29
+    lean: Primrose.Revision11.independent_holes
+    module: V11
+    status: proved
+    note: Side 32. Full statement and scope in README.md.
+  - source: Lemma 6, p. 11
+    lean: Primrose.Cyclic.lemma6
+    module: CyclicBox
+    status: proved
+    note: Cyclic boxes. Full statement and scope in README.md.
+  - source: Proposition 7, p. 13
+    lean: Primrose.proposition7
+    module: Theorem1
+    status: proved
+    note: Products of cyclic groups. Full statement and scope in README.md.
+  - source: Proposition 7, p. 13
+    lean: Primrose.product_placement
+    module: SaturationProof
+    status: proved
+    note: Prescribed product layout. Full statement and scope in README.md.
+  - source: Lemma 8, p. 15
+    lean: Primrose.lemma8_physical
+    module: Physical
+    status: proved
+    note: Two pivots. Full statement and scope in README.md.
+  - source: Lemma 9, p. 15
+    lean: Primrose.lemma9
+    module: Physical
+    status: proved
+    note: A short neighbour is impossible. Full statement and scope in README.md.
+  - source: Lemma 9, p. 15
+    lean: Primrose.Nine.nine_shifts
+    module: NineShifts
+    status: proved
+    note: Supporting count. Full statement and scope in README.md.
+  - source: Lemma 10, p. 16
+    lean: Primrose.lemma10_physical
+    module: PhysicalTen
+    status: proved
+    note: Every-history generation. Full statement and scope in README.md.
+  - source: Lemma 10, p. 16
+    lean: Primrose.lemma10_count
+    module: PhysicalTen
+    status: proved
+    note: Every-history size. Full statement and scope in README.md.
+  - source: Theorem 11, p. 17
+    lean: Primrose.theorem11
+    module: Theorem11
+    status: proved
+    note: Arbitrary physical sides. Full statement and scope in README.md.
+  - source: Proposition 12, p. 22
+    lean: Primrose.proposition12
+    module: Endpoints
+    status: proved
+    note: Pure fractional endpoint. Full statement and scope in README.md.
+  - source: Proposition 12, p. 22
+    lean: Primrose.proposition12_least
+    module: Threshold
+    status: proved
+    note: Optimal intercept. Full statement and scope in README.md.
+  - source: Theorem 13, p. 23
+    lean: Primrose.theorem13
+    module: PureSigned
+    status: proved
+    note: Integral presentation. Full statement and scope in README.md.
+  - source: Corollary 14, p. 24
+    lean: Primrose.corollary14
+    module: DegreeOne
+    status: proved
+    note: Degree-one damage. Full statement and scope in README.md.
+  - source: Proposition 15, p. 31
+    lean: Primrose.retained_face
+    module: SaturationProof
+    status: proved
+    note: Pruning. Full statement and scope in README.md.
+  - source: Proposition 16, p. 32
+    lean: Primrose.signed_prescription
+    module: SaturationProof
+    status: proved
+    note: The specified row. Full statement and scope in README.md.
+  - source: Theorem 17, p. 34
+    lean: Primrose.theorem17
+    module: SignedThreshold
+    status: proved
+    note: Uniform signed threshold. Full statement and scope in README.md.
+  - source: Theorem 17, p. 34
+    lean: Primrose.theorem17_abstract
+    module: QuotientThreshold
+    status: proved
+    note: Presentation alone. Full statement and scope in README.md.
+acknowledgements: Lean and mathlib contributors. Extensive assistance from OpenAI ChatGPT and Codex
+  in the research, proof development and review.

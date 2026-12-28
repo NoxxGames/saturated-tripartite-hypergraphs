@@ -1,0 +1,38 @@
+{
+  "challenge_module": "SaturationClaims",
+  "solution_module": "SaturationProof",
+  "theorem_names": [
+    "Primrose.Revision11.sparse",
+    "Primrose.theorem2",
+    "Primrose.theorem11",
+    "Primrose.Displacement.lemma3_match",
+    "Primrose.Displacement.actual_saturation",
+    "Primrose.lemma4",
+    "Primrose.lemma5",
+    "Primrose.lemma5_least",
+    "Primrose.Cyclic.lemma6",
+    "Primrose.proposition7",
+    "Primrose.lemma8_physical",
+    "Primrose.lemma9",
+    "Primrose.Nine.nine_shifts",
+    "Primrose.lemma10_physical",
+    "Primrose.lemma10_count",
+    "Primrose.proposition12",
+    "Primrose.proposition12_least",
+    "Primrose.theorem13",
+    "Primrose.corollary14",
+    "Primrose.retained_face",
+    "Primrose.signed_prescription",
+    "Primrose.theorem17",
+    "Primrose.theorem17_abstract",
+    "Primrose.product_placement",
+    "Primrose.retained_weights",
+    "Primrose.Revision11.independent_holes"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
